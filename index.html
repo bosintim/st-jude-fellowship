@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>St. Jude Fellowship</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="site-title">St. Jude Fellowship</a>
+      <button id="menu-btn" class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-menu">
+        Menu
+      </button>
+      <nav id="nav-menu" class="nav-menu" aria-label="Main navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="events.html">Events</a>
+        <a href="#contact">Get in Touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <img
+        src="images/fellowship.jpg"
+        alt="Members of St. Jude Fellowship talking after Sunday service"
+        class="intro-img"
+      >
+      <div class="intro-text">
+        <h1>Small group, open doors.</h1>
+        <p>We meet every Wednesday evening for Bible study, prayer, and tea. Anyone is welcome, whether you've attended church for years or are just visiting.</p>
+        <p><strong>Regular time:</strong> Wednesdays, 6:30 PM – 8:00 PM<br>
+           <strong>Location:</strong> Parish Hall, Room 2</p>
+        <a href="events.html" class="btn">See upcoming dates</a>
+      </div>
+    </section>
+
+    <section class="activities">
+      <h2>What we do</h2>
+      <div class="grid-3">
+        <article class="box">
+          <h3>Midweek Bible Study</h3>
+          <p>We read one chapter together each week and talk through what it means for everyday life.</p>
+        </article>
+        <article class="box">
+          <h3>Food &amp; Supply Drive</h3>
+          <p>Once a month we pack dry goods and toiletries for families in our neighborhood.</p>
+        </article>
+        <article class="box">
+          <h3>Sunday Choir</h3>
+          <p>Short practice on Saturdays at 4 PM before leading hymns at the 9:30 AM service.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <h2>Get in touch</h2>
+      <p>Have a question or want to join this week's meeting? Send us a quick note.</p>
+
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+          <span class="error" id="name-error"></span>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+          <span class="error" id="email-error"></span>
+        </div>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+          <span class="error" id="message-error"></span>
+        </div>
+
+        <button type="submit" class="btn">Send</button>
+        <p id="form-feedback" class="feedback" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>St. Jude Fellowship &middot; Parish Hall, Room 2 &middot; hello@stjudefellowship.org</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
