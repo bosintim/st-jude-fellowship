@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events | St. Jude Fellowship</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="site-title">St. Jude Fellowship</a>
+      <button id="menu-btn" class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-menu">
+        Menu
+      </button>
+      <nav id="nav-menu" class="nav-menu" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="events.html" class="active">Events</a>
+        <a href="index.html#contact">Get in Touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-head">
+      <h1>Upcoming Events</h1>
+      <p>Here is what is coming up over the next few weeks.</p>
+
+      <div class="filters">
+        <button type="button" class="filter-btn active" data-filter="all">All</button>
+        <button type="button" class="filter-btn" data-filter="study">Study</button>
+        <button type="button" class="filter-btn" data-filter="service">Service</button>
+        <button type="button" class="filter-btn" data-filter="social">Social</button>
+      </div>
+    </section>
+
+    <section class="events-list" aria-label="Schedule">
+      <article class="event-row" data-category="study">
+        <img src="images/study.jpg" alt="Open Bible and notebook on a wooden table" class="event-thumb">
+        <div>
+          <h2>Wednesday Bible Study</h2>
+          <p class="meta">Dec 23 &middot; 6:30 PM &middot; Parish Hall, Room 2</p>
+          <p>Finishing up the Book of Ruth. Bring a Bible if you have one, otherwise we have spares.</p>
+        </div>
+      </article>
+
+      <article class="event-row" data-category="service">
+        <img src="images/food-drive.jpg" alt="Boxes of donated groceries ready to be packed" class="event-thumb">
+        <div>
+          <h2>Food Box Packing</h2>
+          <p class="meta">Dec 26 &middot; 9:00 AM &middot; Main Courtyard</p>
+          <p>We need about six extra hands to sort and pack donations before noon.</p>
+        </div>
+      </article>
+
+      <article class="event-row" data-category="social">
+        <img src="images/potluck.jpg" alt="Shared lunch table in the fellowship hall" class="event-thumb">
+        <div>
+          <h2>After-Service Lunch</h2>
+          <p class="meta">Dec 27 &middot; 11:30 AM &middot; Fellowship Hall</p>
+          <p>Potluck lunch right after the Sunday service. Feel free to bring a simple dish to share.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>St. Jude Fellowship &middot; Parish Hall, Room 2 &middot; hello@stjudefellowship.org</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
